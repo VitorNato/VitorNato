@@ -12,8 +12,20 @@
 
 🤖 Estudando agora: análise de dados com agentes de IA
 
-### Ferramentas que uso
+### Linguagens e frameworks
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,postgres,selenium,git,github,vscode,postman,powershell,windows&perline=9" alt="Python, PostgreSQL, Selenium, Git, GitHub, VS Code, Postman, PowerShell, Windows" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,cs,cpp,html,css,angular,nodejs,dotnet,md&perline=11" alt="Python, JavaScript, TypeScript, C#, C++, HTML, CSS, Angular, Node.js, .NET, Markdown" />
+</a>
+
+### Ferramentas e bancos de dados
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,selenium,git,github,vscode,visualstudio,postman,powershell,windows&perline=11" alt="PostgreSQL, MySQL, SQLite, Selenium, Git, GitHub, VS Code, Visual Studio, Postman, PowerShell, Windows" />
+</a>
+
+### Aprendendo
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=docker,linux,fastapi,githubactions&perline=4" alt="Docker, Linux, FastAPI, GitHub Actions" />
 </a>
