@@ -1,4 +1,4 @@
-##  Vitor 🤖
+##  Vitor Nato🤖
 
 <a href="https://github.com/VitorNato">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=1500&color=7D8590&vCenter=true&width=420&lines=%3E+python+automacao.py;%3E+import+pandas+as+pd;%3E+SELECT+*+FROM+dados;%3E+scraping...+ok" alt="python | pandas | SQL | web scraping" />
